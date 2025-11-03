@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center; /* REQ 2.b: Centralização dos elementos da página. */
+}
+
+header {
+    background-color: #1a2b4d;
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin: 0;
+    color: white;
+}
+
+h2 {
+    color: #1a2b4d;
+}
+
+#game-container {
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white; /* REQ 2.a: Cor de fundo. */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: background-color 0.5s ease;
+}
+
+#guessInput {
+    font-size: 1.2rem;
+    padding: 10px;
+    width: 200px;
+    margin: 10px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    text-align: center;
+}
+
+#guessButton {
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #34495e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+#guessButton:hover {
+    background-color: #50bafc;
+}
+
+#message {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 20px;
+    min-height: 25px; /* Para evitar que a tela pule quando a mensagem aparecer */
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Advinhação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Jogo da Advinhação (0 a 99)</h1>
+    </header>
+
+    <main id="game-container">
+        
+        <h2>Adivinhe o número secreto!</h2>
+        <p>Tente adivinhar o número secreto entre 0 e 99.</p>
+
+        <input type="number" id="guessInput" min="0" max="99" placeholder="Digite seu palpite">
+        
+        <button id="guessButton">Adivinhar!</button>
+
+        <p id="message"></p>
+
+    </main>
+
+    <script src="game.js"></script>
+
+</body>
+</html>

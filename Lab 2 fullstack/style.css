@@ -1,0 +1,102 @@
+/* * Req 2b: As regras estão em um arquivo externo.
+ */
+
+/* =================================== */
+/* Req 2a: Seletor de TAG */
+/* =================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    color: #1a2b4d; /* Um azul escuro */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Tira bordas duplas */
+    margin-top: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #e9ecef; /* Um cinza claro para o cabeçalho */
+    font-weight: bold;
+}
+
+/* =================================== */
+/* Req 2a: Seletor de ID */
+/* =================================== */
+
+#cabecalho-principal {
+    background-color: #1a2b4d; /* Azul escuro */
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+}
+
+/* Alterando o H1 dentro do cabeçalho */
+#cabecalho-principal h1 {
+    color: white;
+    margin: 0;
+    padding-bottom: 15px;
+}
+
+/* =================================== */
+/* Req 2a: Seletor de CLASSE */
+/* =================================== */
+
+.menu-navegacao ul {
+    list-style: none; /* Remove os pontinhos da lista */
+    padding: 0;
+    margin: 0;
+    background-color: #34495e; /* Um azul-acinzentado */
+    overflow: hidden; /* Garante que o fundo se aplique */
+}
+
+.menu-navegacao li {
+    display: inline-block; /* Coloca os itens lado a lado */
+}
+
+.menu-navegacao a {
+    display: block;
+    color: white;
+    text-decoration: none; /* Remove o sublinhado */
+    padding: 14px 20px;
+    font-weight: bold;
+}
+
+.container-principal {
+    padding: 20px 40px;
+    max-width: 900px;
+    margin: 20px auto; /* Centraliza o conteúdo principal */
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* =================================== */
+/* Req 2c: Seletor de PSEUDO-CLASSE (:hover) */
+/* =================================== */
+
+.menu-navegacao a:hover {
+    background-color: #50bafc; /* Muda a cor de fundo ao passar o mouse */
+    color: #1a2b4d; /* Muda a cor do texto */
+}
+
+/* Bônus: Efeito hover na tabela */
+.tabela-projetos tbody tr:hover {
+    background-color: #f9f9f9; /* Destaca a linha da tabela */
+}
